@@ -11,11 +11,12 @@
 
 ## 能做什么
 
-- **201 种规格**：一寸二寸、四六级、教资、社保卡、各国签证等，支持按名称 / 尺寸搜索
-- **两种模式**：导入证件照（检测人脸并按证件框裁切）或一键换底
-- **批量制作**：可多选、可继续添加；单张失败不影响其余
-- **底色自由**：规格预设色 + 自定义颜色，换色不用重跑
-- **完全离线**：启动后不访问网络，照片始终留在你的电脑上
+- **199 种规格（去重校准）**：一寸二寸、四六级、教资、学信网、社保卡、各国签证等，支持空格多词搜索（如「一寸 蓝底」「社保 350」）
+- **离线正装换装**：内置 43 套男装 / 女装 / 儿童正装模板，100% 本机 CPU 合成、保留原人脸五官，支持上下 / 左右 / 肩宽微调，并按规格实施红/黄/绿三级合规提醒
+- **冲印排版照**：支持 6 寸（4R）/ 5 寸（3R）/ A4 一键自动最大张数排版与 300 DPI 直出（含可选裁剪线）
+- **制作页高效精修**：页内免重抠图切换规格、头顶留白与人像缩放微调、长按对比原图
+- **批量制作与底色自由**：多选或拖入批量处理；规格预设色 + 自定义颜色换色免重跑；PNG/JPEG 精准 DPI 与按 KB 上限压缩
+- **完全离线**：启动后不访问网络，照片始终留在你的电脑上，离开或退出自动清理临时预览缓存
 
 ## 软件截图
 
@@ -47,15 +48,23 @@
 
 ## 下载
 
-当前版本 **[0.1.0](https://github.com/yuanmomoya/cun-zhao-package/releases/tag/v0.1.0)**，可从 [GitHub Releases](https://github.com/yuanmomoya/cun-zhao-package/releases) 或夸克网盘下载对应平台安装包。
+当前版本 **[0.1.1](https://github.com/yuanmomoya/cun-zhao-package/releases/tag/v0.1.1)**，可从 [GitHub Releases](https://github.com/yuanmomoya/cun-zhao-package/releases) 或夸克网盘下载对应平台安装包，也可访问 [项目官网](https://devxiaoyuan.com/software/cun-zhao)。
 
 | 平台 | GitHub | 夸克网盘 | 状态 |
 |---|---|---|---|
-| macOS 13.3+（Apple Silicon） | [`cun-zhao_0.1.0_aarch64.pkg`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.0/cun-zhao_0.1.0_aarch64.pkg) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 推荐。安装时去掉隔离标记，避免「已损坏，无法打开」 |
-| macOS 13.3+（Apple Silicon） | [`cun-zhao_0.1.0_aarch64.dmg`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.0/cun-zhao_0.1.0_aarch64.dmg) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 拖到「应用程序」。若仍提示已损坏，改用 pkg |
-| Windows 10/11 x64 | [`cun-zhao_0.1.0_x64-setup.exe`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.0/cun-zhao_0.1.0_x64-setup.exe) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 已发布 · 未签名：SmartScreen 选「仍要运行」；需 WebView2（Win11 自带） |
+| macOS 13.3+（Apple Silicon） | [`cun-zhao_0.1.1_aarch64.pkg`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.1/cun-zhao_0.1.1_aarch64.pkg) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 推荐。安装时去掉隔离标记，避免「已损坏，无法打开」 |
+| macOS 13.3+（Apple Silicon） | [`cun-zhao_0.1.1_aarch64.dmg`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.1/cun-zhao_0.1.1_aarch64.dmg) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 拖到「应用程序」。若仍提示已损坏，改用 pkg |
+| Windows 10/11 x64 | [`cun-zhao_0.1.1_x64-setup.exe`](https://github.com/yuanmomoya/cun-zhao-package/releases/download/v0.1.1/cun-zhao_0.1.1_x64-setup.exe) | [网盘下载](https://pan.quark.cn/s/cac8e13139bb) | 已发布 · 简体中文安装程序；未签名时 SmartScreen 选「仍要运行」；需 WebView2（Win11 自带） |
 
-建议 64 位系统、内存 8GB 以上、预留约 300MB 磁盘空间。macOS 需 Apple Silicon 且系统为 13.3 或更高；Windows 为 x64。
+建议 64 位系统、内存 8GB 以上、预留约 350MB 磁盘空间。macOS 需 Apple Silicon 且系统为 13.3 或更高；Windows 为 x64。
+
+## 0.1.1 更新说明
+
+- **新增纯离线正装换装**：内置 43 套男装 / 女装 / 儿童正装模板与 6 分类人体解析，自动按真实领口轮廓无缝贴合，100% 保留原图人脸五官像素，支持上下 / 左右 / 肩宽微调，并按考试/证照合规风险提供三级提示
+- **新增冲印排版照**：支持 6 寸 / 5 寸 / A4 纸张自动横竖排布最大张数，300 DPI 高清直出（支持外侧裁剪辅助线）
+- **制作页体验升级**：支持页内免重抠图切换规格、头顶留白与缩放微调、按住对比原图；修复大批量照片与外部磁盘预览问题，优化推理速度与内存占用（ONNX Session 空闲自动释放）
+- **导出合规升级**：JPEG 写入 JFIF 300/350 DPI、不透明 PNG 自动 RGB8 瘦身、并行体积探测更快更准
+- **全新视觉与入口**：换装 Apple HIG 风格新图标，首页底部新增官网直达与「寸照」小程序码
 
 ## 0.1.0 更新说明
 
@@ -70,7 +79,7 @@
 ## 安装注意
 
 1. 从 [Releases](https://github.com/yuanmomoya/cun-zhao-package/releases) 或上方夸克网盘下载，按系统选择文件。
-2. **macOS**：优先下载 `cun-zhao_0.1.0_aarch64.pkg` 并安装。它会去掉下载带来的隔离标记，避免提示「已损坏，无法打开」。若使用 dmg，把「寸照」拖到「应用程序」；若仍提示已损坏，改用 pkg。
+2. **macOS**：优先下载 `cun-zhao_0.1.1_aarch64.pkg` 并安装。它会去掉下载带来的隔离标记，避免提示「已损坏，无法打开」。若使用 dmg，把「寸照」拖到「应用程序」；若仍提示已损坏，改用 pkg。
 3. **Windows**：若 SmartScreen 拦截，选「更多信息」→「仍要运行」；Win10 需已安装 [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。
 4. 安装到当前用户即可，一般不需要管理员权限。
 
