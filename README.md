@@ -20,22 +20,27 @@
 
 ## 软件截图
 
-首页浏览热门规格，搜索名称或尺寸后导入照片；制作页可预览标准照、换底并导出。
+首页支持热门规格浏览与多词筛选；制作页一站式完成换底色、43 套离线正装换装、构图微调、长按对比原图与 300 DPI 冲印排版照直出。
 
 <p align="center">
   <img src="images/index-1.png" width="860" alt="首页：浏览热门证件照规格" />
 </p>
-<p align="center"><em>首页：浏览热门规格，导入证件照或一键换底</em></p>
+<p align="center"><em>首页：199 种校准规格分类浏览，支持快捷搜索（⌘K）与拖入批量制作</em></p>
 
 <p align="center">
-  <img src="images/index-2.png" width="860" alt="制作页：预览标准照并更换底色" />
+  <img src="images/index-2.png" width="860" alt="制作页：离线正装换装与实时微调" />
 </p>
-<p align="center"><em>制作页：预览标准照 / 高清照 / 透明底，更换底色后导出</em></p>
+<p align="center"><em>制作页 · 离线正装换装：43 套男/女/儿童正装本机 CPU 合成，支持上下/左右/肩宽微调与按住对比原图</em></p>
 
 <p align="center">
-  <img src="images/index-3.png" width="860" alt="搜索规格：按名称查找教师资格证等" />
+  <img src="images/index-3.png" width="860" alt="制作页：6 寸冲印排版照（300 DPI）" />
 </p>
-<p align="center"><em>搜索规格：输入「教师」即可筛出教资相关尺寸</em></p>
+<p align="center"><em>制作页 · 冲印排版照：6 寸 / 5 寸 / A4 自动排布最大张数，支持裁剪线与 300 DPI 高清直出</em></p>
+
+<p align="center">
+  <img src="images/index-4.png" width="860" alt="规格搜索与首页底部官网小程序入口" />
+</p>
+<p align="center"><em>规格搜索与底栏：输入「教师」精准区分教资认定/笔试各版本，底部直达项目官网与小程序</em></p>
 
 ## 微信小程序
 
@@ -83,7 +88,7 @@
 3. **Windows**：若 SmartScreen 拦截，选「更多信息」→「仍要运行」；Win10 需已安装 [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)。
 4. 安装到当前用户即可，一般不需要管理员权限。
 
-部分考试报名明确要求「不得修图」，请以报考机构为准。
+部分考试报名明确要求「不得修图 / 不得换装」，请以报考机构为准。
 
 ## 关注作者
 
